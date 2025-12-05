@@ -1,1 +1,1 @@
-This is all about EVPN and VXLAN labs and configs across different vendors and platforms
+My notes on EVPN and VXLAN with different vendors and platforms.
